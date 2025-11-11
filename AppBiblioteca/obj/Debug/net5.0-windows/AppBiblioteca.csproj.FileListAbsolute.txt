@@ -1,0 +1,397 @@
+D:\VICTOR 2DS\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.exe
+D:\VICTOR 2DS\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.deps.json
+D:\VICTOR 2DS\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.json
+D:\VICTOR 2DS\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.dev.json
+D:\VICTOR 2DS\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.dll
+D:\VICTOR 2DS\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\ref\AppBiblioteca.dll
+D:\VICTOR 2DS\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.pdb
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.AssemblyReference.cache
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.GenerateResource.cache
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfoInputs.cache
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfo.cs
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.CoreCompileInputs.cache
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.dll
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\ref\AppBiblioteca.dll
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.pdb
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.genruntimeconfig.cache
+D:\VICTOR 2DS\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\Guna.UI2.dll
+D:\VICTOR 2DS\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\System.CodeDom.dll
+D:\VICTOR 2DS\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\System.Management.dll
+D:\VICTOR 2DS\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp3.1\System.Management.dll
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Login.resources
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Properties.Resources.resources
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.CopyComplete
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form2.resources
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form3.resources
+D:\VICTOR 2DS\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form4.resources
+D:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.exe
+D:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.deps.json
+D:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.json
+D:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.dev.json
+D:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.dll
+D:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.pdb
+D:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\Guna.UI2.dll
+D:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\System.CodeDom.dll
+D:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\System.Management.dll
+D:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp3.1\System.Management.dll
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.AssemblyReference.cache
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Login.resources
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form2.resources
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form3.resources
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form4.resources
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Properties.Resources.resources
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.GenerateResource.cache
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfoInputs.cache
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfo.cs
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.CoreCompileInputs.cache
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.dll
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.pdb
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.genruntimeconfig.cache
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\ref\AppBiblioteca.dll
+E:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.exe
+E:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.deps.json
+E:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.json
+E:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.dev.json
+E:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.dll
+E:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\ref\AppBiblioteca.dll
+E:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.pdb
+E:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\Guna.UI2.dll
+E:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\System.CodeDom.dll
+E:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\System.Management.dll
+E:\Csharp\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp3.1\System.Management.dll
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.AssemblyReference.cache
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Login.resources
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form2.resources
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form3.resources
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form4.resources
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Properties.Resources.resources
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.GenerateResource.cache
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfoInputs.cache
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfo.cs
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.CoreCompileInputs.cache
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.CopyComplete
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.dll
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\ref\AppBiblioteca.dll
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.pdb
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.genruntimeconfig.cache
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormLogin.resources
+E:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form5.resources
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form5.resources
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormCriar.resources
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormLogin.resources
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\AppBibli.7066859A.Up2Date
+D:\Csharp\AppBiblioteca\obj\Debug\net5.0-windows\refint\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.AssemblyReference.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Login.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form2.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form3.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form4.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form5.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormCriar.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormLogin.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Properties.Resources.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.GenerateResource.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfoInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfo.cs
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\refint\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.exe
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.deps.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.dev.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\Guna.UI2.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\System.CodeDom.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\System.Management.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp3.1\System.Management.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBibli.7066859A.Up2Date
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.genruntimeconfig.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\AppBiblioteca\obj\Debug\net5.0-windows\ref\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.exe
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.deps.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.dev.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\Guna.UI2.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\System.CodeDom.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\System.Management.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp3.1\System.Management.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.AssemblyReference.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Login.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form2.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form3.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form4.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form5.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormCriar.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormLogin.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Properties.Resources.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.GenerateResource.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfoInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfo.cs
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBibli.7066859A.Up2Date
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\refint\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.genruntimeconfig.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\ref\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormAutor.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v2\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormGenero.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.exe
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.deps.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.dev.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\Guna.UI2.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\System.CodeDom.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\System.Management.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp3.1\System.Management.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.AssemblyReference.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Login.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form2.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form3.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form4.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form5.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormAutor.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormCriar.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormGenero.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormLogin.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Properties.Resources.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.GenerateResource.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfoInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfo.cs
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBibli.7066859A.Up2Date
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\refint\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.genruntimeconfig.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v3\AppBiblioteca\obj\Debug\net5.0-windows\ref\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.exe
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.deps.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.dev.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\Guna.UI2.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\System.CodeDom.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\System.Management.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp3.1\System.Management.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.AssemblyReference.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Login.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form2.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form3.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form4.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form5.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormAutor.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormCriar.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormGenero.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormLogin.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Properties.Resources.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.GenerateResource.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfoInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfo.cs
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBibli.7066859A.Up2Date
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\refint\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.genruntimeconfig.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v4\AppBiblioteca\obj\Debug\net5.0-windows\ref\AppBiblioteca.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.exe
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.deps.json
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.json
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.dev.json
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\ref\AppBiblioteca.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\Guna.UI2.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\System.CodeDom.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\System.Data.SqlClient.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\System.Management.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp3.1\System.Management.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.AssemblyReference.cache
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Login.resources
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form2.resources
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form3.resources
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form4.resources
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form5.resources
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormAutor.resources
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormCriar.resources
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormGenero.resources
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormLogin.resources
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Properties.Resources.resources
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.GenerateResource.cache
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfoInputs.cache
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfo.cs
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.CopyComplete
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\ref\AppBiblioteca.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.genruntimeconfig.cache
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\itextsharp.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\BouncyCastle.Crypto.dll
+C:\Users\Lab5-1\Downloads\v4\AppBiblioteca\bin\Debug\net5.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.exe
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.deps.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.dev.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\Guna.UI2.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\itextsharp.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\System.CodeDom.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\System.Management.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp3.1\System.Management.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.AssemblyReference.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Login.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form2.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form3.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form4.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form5.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormAutor.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormCriar.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormGenero.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormLogin.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Properties.Resources.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.GenerateResource.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfoInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfo.cs
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBibli.7066859A.Up2Date
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\refint\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.genruntimeconfig.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v5-pdf\AppBiblioteca\obj\Debug\net5.0-windows\ref\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.exe
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.deps.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.dev.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\Guna.UI2.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\itextsharp.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\System.CodeDom.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\System.Management.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp3.1\System.Management.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.AssemblyReference.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Login.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form2.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form3.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form4.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form5.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormAutor.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormCriar.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormGenero.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormLogin.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Properties.Resources.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.GenerateResource.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfoInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfo.cs
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBibli.7066859A.Up2Date
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\refint\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.genruntimeconfig.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\ref\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.exe
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.deps.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.runtimeconfig.dev.json
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\Guna.UI2.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\itextsharp.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\System.CodeDom.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\System.Management.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\bin\Debug\net5.0-windows\runtimes\win\lib\netcoreapp3.1\System.Management.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.AssemblyReference.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Login.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form2.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form3.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form4.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Form5.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormAutor.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormCriar.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormGenero.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.FormLogin.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.Properties.Resources.resources
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.GenerateResource.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfoInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.AssemblyInfo.cs
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBibli.7066859A.Up2Date
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\refint\AppBiblioteca.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\AppBiblioteca.genruntimeconfig.cache
+C:\Users\victo\OneDrive\Área de Trabalho\Minha Pasta\Programação\Biblioteca\v6-novasfuncs\AppBiblioteca\obj\Debug\net5.0-windows\ref\AppBiblioteca.dll

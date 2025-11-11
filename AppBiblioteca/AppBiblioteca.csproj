@@ -1,0 +1,47 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net5.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="FormLogin.resx~RF23cfb9.TMP" />
+    <None Remove="FormLogin.resx~RF61e4ba.TMP" />
+    <None Remove="Resources\436171_trash_remove_logout_close_icon %281%29.png" />
+    <None Remove="Resources\436171_trash_remove_logout_close_icon.png" />
+    <None Remove="Resources\7549035_user_interface_zoom_out_minimize_icon.png" />
+    <None Remove="Resources\aaaa.png" />
+    <None Remove="Resources\Assemble Nationale _ Domed Ceiling _ Ceiling Decor _ Old Library Aesthetic _ Reading Room _ Books.jpg" />
+    <None Remove="Resources\b92512f2e3d446dcc458627e2c10921c.png" />
+    <None Remove="Resources\gre.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BouncyCastle.Cryptography" Version="2.4.0" />
+    <PackageReference Include="Guna.UI2.WinForms" Version="2.0.4.6" />
+    <PackageReference Include="iTextSharp" Version="5.5.13.4" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Properties\DataSources\" />
+  </ItemGroup>
+
+</Project>
